@@ -2,7 +2,7 @@
 
 ## 🎓 Contexto Educacional
 
-Este projeto faz parte do **Curso de Formação em IA** oferecido pelo **Instituto ECOA PUC-Rio** em parceria com o **Serratec**. 
+Este projeto faz parte do **Curso de Formação em IA** oferecido pelo **Instituto ECOA PUC-Rio** em parceria com o **Serratec**.
 
 O curso aborda conceitos fundamentais sobre Inteligência Artificial e aplicações práticas de Modelos de Linguagem de Grande Escala (Large Language Models - LLMs), explorando ferramentas modernas como LangChain e LangGraph para criar soluções de IA.
 
@@ -19,20 +19,20 @@ Sistema inteligente de perguntas e respostas que **carrega documentos PDF**, **e
 ✅ Processamento de perguntas em linguagem natural  
 ✅ Respostas contextualizadas baseadas no documento  
 ✅ Workflow automatizado com LangGraph  
-✅ Integração com LLMs via OpenAI/OpenRouter  
+✅ Integração com LLMs via OpenAI/OpenRouter
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
-| Tecnologia | Descrição |
-|---|---|
-| **Python 3.8+** | Linguagem de programação |
-| **LangChain** | Framework para construir aplicações com LLMs |
-| **LangGraph** | Biblioteca para criar workflows de processamento |
-| **PyPDF** | Extração de texto de arquivos PDF |
-| **OpenAI API** | Acesso aos modelos GPT |
-| **python-dotenv** | Gerenciamento de variáveis de ambiente |
+| Tecnologia        | Descrição                                        |
+| ----------------- | ------------------------------------------------ |
+| **Python 3.8+**   | Linguagem de programação                         |
+| **LangChain**     | Framework para construir aplicações com LLMs     |
+| **LangGraph**     | Biblioteca para criar workflows de processamento |
+| **PyPDF**         | Extração de texto de arquivos PDF                |
+| **OpenAI API**    | Acesso aos modelos GPT                           |
+| **python-dotenv** | Gerenciamento de variáveis de ambiente           |
 
 ---
 
@@ -49,7 +49,8 @@ Sistema inteligente de perguntas e respostas que **carrega documentos PDF**, **e
 ### 1. Clone ou baixe o projeto:
 
 ```bash
-cd seu-diretorio-do-projeto
+git clone https://github.com/Diogooliveira10/pdf-qa-llm-system
+cd pdf-qa-llm-system
 ```
 
 ### 2. Crie um ambiente virtual (recomendado):
@@ -103,6 +104,7 @@ python main.py
 ### 3. Visualize as respostas:
 
 O script testará automaticamente 3 perguntas sobre o documento:
+
 - "Qual é o principal argumento do documento?"
 - "Qual é a importância da lógica de programação?"
 - "O que é um algoritmo?"
@@ -116,8 +118,8 @@ SISTEMA DE PERGUNTAS E RESPOSTAS SOBRE O DOCUMENTO
 
 [Pergunta 1] Qual é o principal argumento do documento?
 ----------------------------------------------------------------------
-[Resposta] O principal argumento do documento é a importância da lógica 
-de programação e dos conceitos fundamentais relacionados à elaboração de 
+[Resposta] O principal argumento do documento é a importância da lógica
+de programação e dos conceitos fundamentais relacionados à elaboração de
 algoritmos, que são essenciais para a implementação de programas...
 ```
 
@@ -184,7 +186,7 @@ Este projeto demonstra:
 
 ## 🔐 Considerações de Segurança
 
-⚠️ **IMPORTANTE**: 
+⚠️ **IMPORTANTE**:
 
 - Nunca faça commit do arquivo `.env` contendo suas chaves de API
 - Use variáveis de ambiente em produção
@@ -225,6 +227,7 @@ llm = ChatOpenAI(model="gpt-4", temperature=0.7)
 ### Erro: "ModuleNotFoundError: No module named 'langchain_community'"
 
 **Solução:**
+
 ```bash
 pip install langchain-community
 ```
@@ -232,6 +235,7 @@ pip install langchain-community
 ### Erro: "No module named 'langchain.prompts'"
 
 **Solução:**
+
 ```bash
 pip install langchain-core
 ```
@@ -267,6 +271,7 @@ Este projeto é fornecido como material educacional do curso de Formação em IA
 ## 💬 Dúvidas e Sugestões
 
 Para dúvidas sobre o projeto, consulte:
+
 - A documentação do LangChain
 - A documentação do LangGraph
 - Os exemplos fornecidos no curso
@@ -275,4 +280,4 @@ Para dúvidas sobre o projeto, consulte:
 
 **Desenvolvido como parte do Curso de Formação em IA - Instituto ECOA PUC-Rio x Serratec**
 
-*Última atualização: Março de 2026*
+_Última atualização: Março de 2026_
